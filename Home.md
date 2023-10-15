@@ -1,4 +1,4 @@
-# ### # 1.0 Introduction Product Description: 
+# 1.0 Introduction Product Description: 
 
 We developped new features and deployed the web application into an User Acceptance Testing environment (UAT) so that the company’s IT department can test the application before releasing it to production.
 
